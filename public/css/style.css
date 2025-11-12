@@ -1,0 +1,85 @@
+/* Soft Pink Theme */
+body {
+    background-color: #fdeff4;
+    font-family: 'Poppins', sans-serif;
+    color: #6b4e71;
+}
+
+.card, .table, form, .container {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow: visible;
+}
+
+/* Table Style */
+.table thead {
+    background-color: #fcd4e1;
+    color: #6b4e71;
+    font-weight: 600;
+}
+.table tbody tr:hover {
+    background-color: #ffeaf1;
+}
+
+/* Button Style */
+.btn-primary {
+    background-color: #ff699d;
+    border-color: #ff699d;
+}
+.btn-primary:hover {
+    background-color: #ff4d88;
+}
+.btn-danger {
+    background-color: #ff809f;
+    border-color: #ff809f;
+}
+.btn-danger:hover {
+    background-color: #ff587b;
+}
+
+/* Form Style */
+.form-label {
+    font-weight: 600;
+    color: #6b4e71;
+}
+
+input, select, textarea {
+    border-radius: 10px !important;
+    border: 1px solid #ffb6d1 !important;
+}
+
+/* Title */
+h2, h3, h1 {
+    color: #d14781;
+    font-weight: 700;
+}
+
+/* Alerts */
+.alert-success {
+    background-color: #ffe3eb;
+    color: #b2366b;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.table-dark-pink thead {
+    background-color: #ff9dc9;
+    color: #7b224b;
+    font-weight: 600;
+}
+\.btn-pink {
+    background-color: #f8a5c2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 5px 12px;
+    transition: all 0.2s ease;
+}
+
+.btn-pink:hover {
+    background-color: #f78fb3;
+    transform: translateY(-1px);
+}
